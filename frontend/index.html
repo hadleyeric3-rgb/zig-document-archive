@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Document Archive</title>
+  <link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="/">Document Archive</a>
+    <div class="top-actions"><span id="api-state" class="status">API not checked</span></div>
+  </header>
+  <main id="app" class="container">
+    <section class="page-heading">
+      <div><p class="eyebrow">WORKSPACE</p><h1>Archives</h1><p class="muted">Store, process, search, and organize your documents.</p></div>
+      <button id="new-archive" class="primary">New archive</button>
+    </section>
+    <section class="toolbar"><input id="search" type="search" placeholder="Search archives…" aria-label="Search archives"><button id="refresh">Refresh</button></section>
+    <section id="archive-grid" class="archive-grid"><div class="empty">Loading archives…</div></section>
+  </main>
+  <dialog id="create-dialog">
+    <form method="dialog" id="create-form">
+      <h2>Create archive</h2><label>Archive name<input id="archive-name" required maxlength="120" placeholder="e.g. Receipts 2026"></label>
+      <div class="dialog-actions"><button value="cancel">Cancel</button><button id="create-submit" class="primary" value="default">Create</button></div>
+    </form>
+  </dialog>
+  <script src="/assets/app.js"></script>
+</body>
+</html>

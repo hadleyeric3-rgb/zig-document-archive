@@ -1,0 +1,1 @@
+No generated model weights or ONNX Runtime binaries are bundled. Add compatible models and runtime separately after validating Android ABI support.

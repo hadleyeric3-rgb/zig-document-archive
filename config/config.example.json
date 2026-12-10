@@ -1,0 +1,25 @@
+{
+  "server": {
+    "host": "127.0.0.1",
+    "port": 8080,
+    "data_dir": "./data"
+  },
+  "ai": {
+    "default_provider": "onnx_local",
+    "onnx": {
+      "enabled": false,
+      "model_dir": "./models",
+      "execution_provider": "cpu"
+    },
+    "remote": {
+      "enabled": false,
+      "endpoint": "",
+      "api_key_env": "DOCUMENT_AI_API_KEY",
+      "model": ""
+    }
+  },
+  "limits": {
+    "max_upload_bytes": 52428800,
+    "max_pages_per_document": 500
+  }
+}

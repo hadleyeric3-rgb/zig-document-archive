@@ -1,0 +1,22 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>Archive details</title><link rel="stylesheet" href="/assets/app.css">
+</head>
+<body>
+  <header class="topbar"><a class="brand" href="/">Document Archive</a><a href="/">All archives</a></header>
+  <main class="container">
+    <a class="back" href="/">← All archives</a>
+    <section class="page-heading"><div><p class="eyebrow">ARCHIVE</p><h1 id="archive-title">Loading…</h1><p id="archive-meta" class="muted"></p></div>
+      <label class="upload-button">Add files<input id="file-input" type="file" multiple accept="image/*,application/pdf"></label>
+    </section>
+    <section class="panel"><div class="panel-heading"><h2>Processing pipeline</h2><button id="process" class="primary">Process archive</button></div><div class="pipeline">
+      <div>Original input</div><span>→</span><div>PDF conversion</div><span>→</span><div>ONNX OCR</div><span>→</span><div>Analysis</div><span>→</span><div>JSON</div>
+    </div></section>
+    <section class="panel"><div class="panel-heading"><h2>Related objects</h2><button id="reload">Refresh</button></div><div id="objects" class="object-list">Loading…</div></section>
+    <section class="panel"><h2>Upload activity</h2><div id="activity" class="muted">No recent activity.</div></section>
+  </main>
+  <script src="/assets/archive.js"></script>
+</body>
+</html>

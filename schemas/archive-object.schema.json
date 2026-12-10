@@ -1,0 +1,71 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "ArchiveObject",
+  "type": "object",
+  "required": [
+    "id",
+    "archive_id",
+    "type",
+    "status",
+    "storage_path"
+  ],
+  "properties": {
+    "id": {
+      "type": "string"
+    },
+    "archive_id": {
+      "type": "string"
+    },
+    "type": {
+      "enum": [
+        "original_input",
+        "pdf_conversion",
+        "txt_inference",
+        "data_analysis",
+        "structured_json"
+      ]
+    },
+    "parent_id": {
+      "type": [
+        "string",
+        "null"
+      ]
+    },
+    "relationships": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "target_id",
+          "relation"
+        ],
+        "properties": {
+          "target_id": {
+            "type": "string"
+          },
+          "relation": {
+            "type": "string"
+          }
+        }
+      }
+    },
+    "storage_path": {
+      "type": "string"
+    },
+    "status": {
+      "enum": [
+        "pending",
+        "processing",
+        "complete",
+        "failed"
+      ]
+    },
+    "created_at": {
+      "type": "string",
+      "format": "date-time"
+    },
+    "metadata": {
+      "type": "object"
+    }
+  }
+}

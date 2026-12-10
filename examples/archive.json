@@ -1,0 +1,10 @@
+{
+  "id": "archive_1",
+  "title": "Example archive",
+  "created_at": "2026-12-09T00:00:00Z",
+  "object_ids": [
+    "obj_original_1",
+    "obj_pdf_1",
+    "obj_text_1"
+  ]
+}
